@@ -268,6 +268,7 @@ function restoreStoredConsent() {
 }
 
 gtagSet({
+  'developer_id.dMDFiMW': true,
   url_passthrough: !!data.urlPassthrough,
   ads_data_redaction: !!data.adsDataRedaction,
 });
@@ -314,6 +315,9 @@ ___WEB_PERMISSIONS___
           "value": {
             "type": 2,
             "listItem": [
+              { "type": 1,
+               "string": "developer_id.dMDFiMW"
+              },
               {
                 "type": 1,
                 "string": "url_passthrough"
